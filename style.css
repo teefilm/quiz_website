@@ -1,0 +1,449 @@
+/* ===============================
+   RESET & BASE
+================================ */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6fa;
+  font-family: inherit;
+}
+
+/* ===============================
+   โทนสีหลัก
+================================ */
+:root {
+  --blue: #1f3c88;
+  --blue-dark: #163172;
+  --border-blue: #162e66;
+  --gray: #555;
+  --light-bg: #f4f6fa;
+}
+
+/* ===============================
+   เมนูด้านบน
+================================ */
+.navbar {
+  background-color: var(--blue);
+  border-bottom: 3px solid var(--border-blue);
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar-menu a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 16px;
+}
+
+.navbar-menu a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   โครงสร้างหลัก
+================================ */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* ===============================
+   กล่องบทเรียน
+================================ */
+.subjects {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: #fff;
+  width: 280px;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.card h2 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--gray);
+  margin-bottom: 15px;
+}
+
+/* ===============================
+   ปุ่ม
+================================ */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  background-color: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: var(--blue-dark);
+}
+
+/* ===============================
+   หน้าทำแบบทดสอบ
+================================ */
+.quiz-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.quiz-title {
+  text-align: center;
+  color: var(--blue);
+}
+
+.quiz-desc {
+  text-align: center;
+  color: var(--gray);
+  margin-bottom: 30px;
+}
+
+.question {
+  background-color: #f9fafc;
+  border: 1px solid #dcdfe6;
+  border-left: 5px solid var(--blue);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 6px;
+}
+
+.question p {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.question label {
+  display: block;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1px solid #dcdfe6;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.question label:hover {
+  background-color: #eef2fb;
+}
+
+.question input[type="radio"] {
+  margin-right: 10px;
+}
+
+.submit-btn,
+button.btn {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 35px;
+  font-size: 18px;
+  background-color: var(--blue);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit-btn:hover,
+button.btn:hover {
+  background-color: var(--blue-dark);
+}
+
+.link-back {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.link-back:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   หน้าเกี่ยวกับ
+================================ */
+.about h1,
+.about h2,
+.about h3 {
+  border: none;
+  padding-left: 0;
+  margin-left: 0;
+  color: var(--blue);
+}
+
+.about h1::before,
+.about h2::before,
+.about h3::before {
+  content: none;
+}
+
+.about p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about .intro {
+  background-color: var(--light-bg);
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.about ul {
+  list-style: none;
+  padding-left: 0;
+  line-height: 1.8;
+}
+
+.about ul li {
+  margin-bottom: 8px;
+}
+
+/* ===============================
+   หน้า LOGIN (แก้ให้ใช้งานได้จริง)
+================================ */
+.login-wrapper {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.login-container h1 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.login-desc {
+  color: var(--gray);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.login-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.login-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--blue);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background-color: var(--blue-dark);
+}
+
+
+/* =========================
+   QUIZ STYLE
+========================= */
+
+.quiz-container {
+  max-width: 900px;
+}
+
+.question-box {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.question-title {
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+
+/* =========================
+   QUIZ FONT & READABILITY
+========================= */
+
+/* ฟอนต์รวมหน้า quiz */
+.quiz-container,
+.question-box,
+.choice-text {
+  font-family: "Sarabun", "Prompt", "Tahoma", sans-serif;
+}
+
+/* หัวข้อคำถาม */
+.question-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+/* =========================
+   QUESTION CARD
+========================= */
+
+.question-box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 24px 26px;
+  margin-bottom: 28px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  border-left: 6px solid #1e90ff;
+}
+
+/* =========================
+   CHOICE STYLE
+========================= */
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* วงกลม radio */
+.choice input[type="radio"] {
+  margin-top: 4px;
+  transform: scale(1.1);
+  flex-shrink: 0;
+}
+
+/* ข้อความคำตอบ */
+.choice-text {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* hover */
+.choice:hover {
+  background: #f0f7ff;
+}
+
+/* =========================
+   ✅ SELECTED EFFECT
+========================= */
+
+/* เมื่อเลือกแล้ว */
+.choice input[type="radio"]:checked + .choice-text {
+  font-weight: 600;
+  color: #0b3d91;
+}
+
+/* แถบพื้นหลังเมื่อเลือก */
+.choice:has(input[type="radio"]:checked) {
+  background: #e8f2ff;
+  border: 1px solid #1e90ff;
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.quiz-actions {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.quiz-actions .btn {
+  padding: 14px 44px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .question-box {
+    padding: 18px;
+  }
+
+  .question-title {
+    font-size: 15.5px;
+  }
+
+  .choice-text {
+    font-size: 14.5px;
+  }
+}
+
+
+
